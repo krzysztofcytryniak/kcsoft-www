@@ -1,0 +1,11 @@
+name = "kcsoft-kontakt"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Binding do wysyłki e-maili (Email Routing). Na planie Free odbiorca musi być
+# zweryfikowanym adresem docelowym w Email Routing domeny kcsoft.pl.
+[[send_email]]
+name = "MAILER"
+
+# Adres odbiorcy ustaw jako zmienną w panelu Workera (Settings > Variables)
+# albo: wrangler secret put TO_ADDRESS
