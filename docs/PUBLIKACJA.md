@@ -4,7 +4,7 @@
 
 Stan na 2026-12-23. Strona działa na Cloudflare Pages w projekcie `kcsoft`. Nową wersję wgrywa się ręcznie jako plik ZIP. Zmiana w GitHub sama nie zmienia strony.
 
-> **Ważne przed najbliższą publikacją.** 2026-12-23 strona na kcsoft.pl była nowsza niż kopia na dysku i niż katalog `site/` w GitHub. W obu kopiach brakuje m.in. produktów „Kontrola jakości danych”, „KeyCopy” i „KeySee Kontrola”, a na dysku także strony `/panel-biura/` i folderu `fonts`. Wgranie którejkolwiek z nich usunie te rzeczy ze strony. Najpierw trzeba uzupełnić pliki do stanu strony na żywo.
+Kopie strony na dysku (`_kcsoft-www`) i w GitHub (`site/`) uzupełniono 2026-12-23 do stanu strony na żywo. Przy każdej zmianie strony aktualizuj oba miejsca. Jeśli ktoś opublikuje coś z innego miejsca, najpierw uzupełnij kopie, bo inaczej następna publikacja cofnie tę zmianę.
 
 ## 1. Dane logowania
 
@@ -28,11 +28,10 @@ Hasła nie zapisuj w tym dokumencie ani w GitHub. Trzymaj je w menedżerze hase�
 
 Nowa wersja zastępuje poprzednią w całości. Czego nie ma w ZIP-ie, tego nie będzie na stronie.
 
-1. Przygotuj folder z kompletem plików strony. W GitHub jest to katalog `site/` w repozytorium [kcsoft-www](https://github.com/krzysztofcytryniak/kcsoft-www).
+1. Przygotuj folder z kompletem plików strony. Aktualny komplet jest w pliku `kcsoft-strona-www.zip` na dysku oraz w katalogu `site/` w repozytorium [kcsoft-www](https://github.com/krzysztofcytryniak/kcsoft-www).
 2. Sprawdź, czy folder zawiera:
    - pliki `index.html`, `404.html`, `robots.txt`, `sitemap.xml` i `favicon.ico`,
-   - foldery `logo`, `screenshots`, `fonts` i `panel-biura`,
-   - folder `video`, do którego odwołuje się obecna strona.
+   - foldery `logo`, `screenshots`, `fonts`, `panel-biura` i `video`.
 3. Wejdź do środka folderu, zaznacz wszystko (Ctrl+A) i spakuj do ZIP. `index.html` musi leżeć bezpośrednio w ZIP-ie, a nie w podfolderze.
 4. Zapisz plik jako `D:\Spectra\SpectraHelp\_kcsoft-www\kcsoft-strona-www.zip`. Starszy ZIP zachowaj pod inną nazwą.
 5. Nie pakuj całego folderu `_kcsoft-www`. Są w nim kopie zapasowe i ta dokumentacja, a wszystko z ZIP-a staje się publiczne.
@@ -52,7 +51,7 @@ Limit przy wgrywaniu w przeglądarce to 1000 plików i 25 MiB na jeden plik.
 2. Sprawdź menu, logo, listę produktów i linki do instrukcji.
 3. Otwórz https://kcsoft.pl/panel-biura/.
 4. Wyślij próbną wiadomość z formularza i sprawdź, czy doszła.
-5. Zapisz opublikowane pliki w katalogu `site/` w GitHub, żeby repozytorium zgadzało się ze stroną.
+5. Zapisz opublikowane pliki w katalogu `site/` w GitHub i w folderze `_kcsoft-www` na dysku, żeby zgadzały się ze stroną.
 
 ## 6. Powrót do poprzedniej wersji
 

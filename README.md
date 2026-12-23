@@ -6,10 +6,10 @@ Strona firmowa KC Soft hostowana na **Cloudflare Pages** (projekt `kcsoft`, wdro
 
 | Katalog | Co to jest |
 |---|---|
-| `site/` | Pełna paczka strony (34 pliki) – dokładnie to, co wgrywa się do Cloudflare Pages: `index.html`, `panel-biura/`, `404.html`, `sitemap.xml`, `robots.txt`, `favicon.ico`, `logo/`, `screenshots/`, `fonts/` (czcionki lokalne zamiast Google Fonts). |
+| `site/` | Pełna paczka strony (35 plików) – dokładnie to, co wgrywa się do Cloudflare Pages: `index.html`, `panel-biura/`, `404.html`, `sitemap.xml`, `robots.txt`, `favicon.ico`, `logo/`, `screenshots/`, `video/`, `fonts/` (czcionki lokalne zamiast Google Fonts). |
 | `worker/` | Worker `kcsoft-kontakt` obsługujący formularze (strona główna i `/panel-biura/`). Kod **odtworzony** z opisu wdrożenia – przed nadpisaniem porównaj z wersją w panelu Cloudflare. |
 
-Stan w repo: produkcja z 2026-12-09 (wdrożenie `dfd0d574`, oficjalne logo z metalicznym „KC”, `?v=kc3`).
+Stan w repo: strona na żywo z 2026-12-23, pobrana z `kcsoft-25t.pages.dev` (adresy e-mail odkodowane do postaci sprzed obfuskacji Cloudflare).
 
 ## Wdrożenie strony
 
@@ -37,5 +37,5 @@ Adres: `https://kcsoft-kontakt.krzysztof-cytryniak.workers.dev/`. CORS: `kcsoft.
 
 ## Uwagi
 
-- Wersja na `kcsoft.pl` ma e-maile obfuskowane przez Cloudflare – oryginalny HTML pobieraj z `*.kcsoft-25t.pages.dev`.
+- Wersja na `kcsoft.pl` ma e-maile obfuskowane przez Cloudflare – wersja na `kcsoft-25t.pages.dev` również, więc po pobraniu trzeba je odkodować.
 - `logo/symfonia.bmp` nie jest już używany (zastąpił go `symfonia.webp`), zostawiony bez zmian, bo jest w aktualnej paczce.

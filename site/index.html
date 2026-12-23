@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="KC Soft">
 <meta property="og:description" content="Programowanie na zamówienie, wsparcie IT i AI dla firm. Integracje Symfonia ERP, KSeF, dane i raporty BI. 26 lat doświadczenia.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"KC Soft","url":"https://kcsoft.pl/","logo":"https://kcsoft.pl/logo/kcsoft-logo-poziom.webp?v=kc3","image":"https://kcsoft.pl/logo/kcsoft-og.jpg?v=kc3","slogan":"KeySee – Widzimy to, co jest kluczowe","description":"Programowanie na zamówienie, wsparcie IT i wdrożenia AI dla firm. Integracje Symfonia ERP i WebAPI, KSeF, dane i raporty BI.","email":"kontakt@kcsoft.pl","telephone":"+48693931178","areaServed":{"@type":"Country","name":"Polska"},"address":{"@type":"PostalAddress","addressLocality":"Warszawa","addressCountry":"PL"},"founder":{"@type":"Person","name":"Krzysztof Cytryniak","jobTitle":"Założyciel, architekt rozwiązań"},"knowsAbout":["Symfonia Finanse i Księgowość","Symfonia Handel","Symfonia WebAPI","KSeF","MS SQL Server","Power BI","C# / .NET","AI dla firm"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"KC Soft","url":"https://kcsoft.pl/","logo":"https://kcsoft.pl/logo/kcsoft-logo-poziom.webp?v=kc3","image":"https://kcsoft.pl/logo/kcsoft-og.jpg?v=kc3","slogan":"KeySee – Widzimy to, co jest kluczowe","description":"Programowanie na zamówienie, wsparcie IT i wdrożenia AI dla firm. Integracje Symfonia ERP i WebAPI, KSeF, dane i raporty BI.","email":"kontakt@kcsoft.pl","telephone":"+48222069800","areaServed":{"@type":"Country","name":"Polska"},"address":{"@type":"PostalAddress","addressLocality":"Warszawa","addressCountry":"PL"},"founder":{"@type":"Person","name":"Krzysztof Cytryniak","jobTitle":"Założyciel, architekt rozwiązań"},"knowsAbout":["Symfonia Finanse i Księgowość","Symfonia Handel","Symfonia WebAPI","KSeF","MS SQL Server","Power BI","C# / .NET","AI dla firm"]}</script>
 <link rel="icon" type="image/png" sizes="64x64" href="logo/favicon-64.png">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
@@ -461,6 +461,11 @@ body.scrolled .bgsym{opacity:.16}
 /* robot wyciszony (2026-12-09) */
 .hero-visual .airobot{opacity:.6;filter:saturate(.55) drop-shadow(0 30px 40px rgba(0,90,120,.12))}
 body.scrolled .bgrobot{opacity:.12}
+
+/* menu Oprogramowanie w dwóch kolumnach (2026-12-16) */
+.dd .sub .grp{list-style:none;padding:8px 12px 4px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:861px){.dd .sub{display:grid;grid-template-columns:repeat(2,minmax(260px,1fr));grid-template-rows:repeat(7,auto);grid-auto-flow:column;column-gap:6px;min-width:560px}}
+@media (max-width:860px){.dd .sub .grp{padding:10px 4px 2px}}
 </style>
 </head>
 <body>
@@ -479,12 +484,18 @@ body.scrolled .bgrobot{opacity:.12}
         <li><a href="#pomoc">Wsparcie</a></li>
         <li><a href="#uslugi">Usługi</a></li>
         <li class="dd"><a href="#oprogramowanie">Oprogramowanie<i class="car" aria-hidden="true"></i></a><ul class="sub">
+          <li class="grp" role="presentation">Symfonia i KSeF</li>
           <li><a href="#ksef-dekretacje" data-open="ksef-dekretacje"><b>KSeF Dekretacje</b><span>Automatyzacja faktur zakupowych</span></a></li>
           <li><a href="#ksef-uzgadnianie" data-open="ksef-uzgadnianie"><b>KSeF Uzgadnianie</b><span>Faktury z KSeF kontra księgi</span></a></li>
           <li><a href="#ksef-panel-biura" data-open="ksef-panel-biura"><b>KSeF Panel biura</b><span>Uzgadnianie, płatności i e-Doręczenia dla biur</span></a></li>
           <li><a href="#webapi-monitor" data-open="webapi-monitor"><b>WebAPI Monitor</b><span>Monitoring usług Symfonia WebAPI</span></a></li>
+          <li><a href="#kontrola-danych" data-open="kontrola-danych"><b>Kontrola jakości danych</b><span>Kontrola danych w Symfonii FK i Handel</span></a></li>
+          <li><a href="#keycopy" data-open="keycopy"><b>KeyCopy</b><span>Kopiowanie i wysyłka dokumentów sprzedaży</span></a></li>
+          <li class="grp" role="presentation">Własne programy</li>
           <li><a href="#keydesk" data-open="keydesk"><b>KeyDesk</b><span>System zgłoszeń dla firm</span></a></li>
-          <li><a href="#spotkajmy-sie" data-open="spotkajmy-sie"><b>Spotkajmy się</b><span>Zapisy i potwierdzenia spotkań</span></a></li></ul></li>
+          <li><a href="#spotkajmy-sie" data-open="spotkajmy-sie"><b>Spotkajmy się</b><span>Zapisy i potwierdzenia spotkań</span></a></li>
+          <li><a href="#keysee-kontrola" data-open="keysee-kontrola"><b>KeySee Kontrola</b><span>Przegląd zabezpieczeń klientów firmy IT</span></a></li>
+        </ul></li>
         <li><a href="#symfonia">Symfonia</a></li>
         <li><a href="#realizacje">Realizacje</a></li>
         <li><a href="#proces">Jak pracuję</a></li>
@@ -618,7 +629,7 @@ body.scrolled .bgrobot{opacity:.12}
               <li><b>Akceptacja przed księgowaniem</b><span>Księgowość sprawdza propozycje i zatwierdza dokumenty przed przekazaniem do Symfonii.</span></li>
               <li><b>Bezpośredni obieg do Symfonii</b><span>Eksport zatwierdzonych dekretów przez Symfonia WebAPI lub do pliku importu.</span></li>
             </ul>
-            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KSeF – automatyczne dekretacje">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KSeF – automatyczne dekretacje">Omów proces księgowy</a></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KSeF – automatyczne dekretacje">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KSeF – automatyczne dekretacje">Omów proces księgowy</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/KSeF-dekretacje-instrukcja.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
           </div>
           <div class="flow" role="img" aria-label="Obieg faktury: pobranie, propozycja dekretu, akceptacja księgowości i przekazanie do Symfonii">
             <div class="flow-h"><span>Obieg faktury</span><b>KSeF → Symfonia FK</b></div>
@@ -652,7 +663,7 @@ body.scrolled .bgrobot{opacity:.12}
               <li><b>Jeden plik Excel</b><span>Podsumowanie klientów, wspólna lista do wyjaśnienia z autofiltrem i arkusze dla każdej kategorii.</span></li>
               <li><b>Symfonia FK i inne programy</b><span>Dane z ksiąg przez Symfonia WebAPI albo z pliku CSV. Tokeny KSeF zostają na komputerze biura.</span></li>
             </ul>
-            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KSeF Uzgadnianie – faktury z KSeF kontra księgi">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KSeF Uzgadnianie – faktury z KSeF kontra księgi">Umów pokaz</a></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KSeF Uzgadnianie – faktury z KSeF kontra księgi">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KSeF Uzgadnianie – faktury z KSeF kontra księgi">Umów pokaz</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/KSeF-uzgadnianie-podrecznik.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
           </div>
           <div class="flow" role="img" aria-label="Uzgodnienie miesiąca: pobranie faktur z KSeF, pobranie dokumentów z ksiąg, dopasowanie i raport w Excelu">
             <div class="flow-h"><span>Uzgodnienie miesiąca</span><b>KSeF ↔ księgi</b></div>
@@ -710,7 +721,7 @@ body.scrolled .bgrobot{opacity:.12}
               <li><b>Wiele instancji, jedna konfiguracja</b><span>Oddzielne adresy, moduły, progi, nazwy usług i ustawienia dla serwerów.</span></li>
               <li><b>Historia i okna serwisowe</b><span>Logi zdarzeń, wyciszanie alertów, retencja i planowane przerwy techniczne.</span></li>
             </ul>
-            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="WebAPI Monitor">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="WebAPI Monitor">Dopasuj monitoring</a></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="WebAPI Monitor">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="WebAPI Monitor">Dopasuj monitoring</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/WebAPI-Monitor-instrukcja.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
           </div>
           <div class="flow" role="img" aria-label="Monitoring WebAPI: sprawdzenie usługi, test Alive i Ping, alert i restart, potwierdzenie powrotu">
             <div class="flow-h"><span>Kontrola cykliczna</span><b>Symfonia WebAPI</b></div>
@@ -729,6 +740,69 @@ body.scrolled .bgrobot{opacity:.12}
           <figcaption>Przykładowy dziennik kontroli z przebiegu testowego DryRun.</figcaption>
         </figure>
 </details>
+      <details class="soft" id="kontrola-danych">
+        <summary><div class="prod-name"><img class="prod-logo" src="logo/kcsoft-logo-poziom.webp?v=kc3" alt="KC Soft — KeySee" width="48" height="16"><div><b>Kontrola jakości <em>danych</em></b><small>Kontrola danych w Symfonii FK i Handel</small></div><span class="prod-brand"><small>Dla</small><img class="prod-logo" src="logo/symfonia.webp" alt="Symfonia sp. z o.o." width="62" height="16"></span></div><span class="soft-more">Szczegóły</span></summary>
+        <div class="prod-panel">
+          <div>
+            <p class="eyebrow">Jakość danych w Symfonii</p>
+            <h2>Znajdź błędy w danych, zanim trafią do raportów</h2>
+            <p class="lead">Program sprawdza bazy Symfonia Finanse i Księgowość oraz Handel gotowym zestawem reguł SQL. Działa lokalnie, wyłącznie czyta dane i przygotowuje raport z listą dokumentów i kontrahentów do poprawy.</p>
+            <ul class="prod-feats">
+              <li><b>21 gotowych reguł</b><span>Obszary FKF (Finanse i Księgowość) i HMF (Handel): dokumenty bez księgowania, niezbilansowane, błędne NIP-y, towary bez kodów, zerowe ceny i inne.</span></li>
+              <li><b>Tylko odczyt</b><span>Program wykonuje wyłącznie zapytania SELECT. Zapis do bazy Symfonii jest zablokowany.</span></li>
+              <li><b>Własne reguły</b><span>Reguła to plik SQL z opisem i parametrami. Można dodać własne i dopasować mapowanie obiektów do bazy klienta.</span></li>
+              <li><b>Raport ze zmianą</b><span>Raport HTML, eksport CSV oraz porównanie z poprzednią kontrolą: co przybyło, a co poprawiono.</span></li>
+              <li><b>Ocena dla klienta</b><span>Jednostronicowe podsumowanie bez danych z baz, do pokazania zarządowi albo klientowi biura.</span></li>
+              <li><b>Wersja DEMO 14 dni</b><span>Bez licencji program działa 14 dni. Potem wymaga licencji KC Soft wydanej na firmę i NIP.</span></li>
+            </ul>
+            <div class="prod-video" style="margin:22px 0 4px"><p class="eyebrow" style="margin-bottom:8px">Film: program w działaniu (ok. 1 min)</p><iframe src="https://drive.google.com/file/d/15joex6A2nfAhbeOBAWJiWj8ViLO_-Ptr/preview" title="Kontrola jakości danych – film z programu" loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid #d7e3ea;background:#0b2a3c"></iframe><p style="margin-top:8px;font-size:.85rem;opacity:.75">Dane na ekranie są przykładowe · <a href="https://drive.google.com/file/d/15joex6A2nfAhbeOBAWJiWj8ViLO_-Ptr/view" target="_blank" rel="noopener">Otwórz film w nowej karcie</a></p></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/KontrolaDanych-0.5.0-DEMO-win-x64.zip" rel="noopener" download="KontrolaDanych-0.5.0-DEMO-win-x64.zip">⬇ Pobierz demo (14 dni)</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="Kontrola jakości danych">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="Kontrola jakości danych">Umów prezentację</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/KontrolaDanych-podrecznik.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
+            <p style="margin-top:10px;font-size:.85rem;opacity:.8">Wersja 0.5.0 · Windows 10/11 x64 · ok. 48 MB (ZIP) · nie wymaga instalacji .NET. Okres próbny: 14 dni od pierwszego uruchomienia, pełny zestaw reguł. Program tylko czyta dane z baz Symfonii. Windows SmartScreen może pokazać ostrzeżenie, bo program nie jest jeszcze podpisany certyfikatem (Więcej informacji → Uruchom mimo to).</p>
+          </div>
+          <div class="flow" role="img" aria-label="Kontrola danych: połączenie z bazą, wybór okresu i reguł, uruchomienie kontroli, raport">
+            <div class="flow-h"><span>Kontrola danych</span><b>Symfonia FK i Handel</b></div>
+            <ol>
+              <li class="done"><div><b>Połącz z bazą</b><span>Serwer i bazy Symfonii, logowanie Windows.</span></div></li>
+              <li class="done"><div><b>Wybierz okres i reguły</b><span>Obszar FKF, HMF albo oba naraz.</span></div></li>
+              <li><div><b>Uruchom kontrolę</b><span>Liczba uwag przy każdej regule i ich ważność.</span></div></li>
+              <li><div><b>Pobierz raport</b><span>HTML, CSV albo ocena dla klienta.</span></div></li>
+            </ol>
+            <p class="back"><b>Bezpiecznie:</b> program nie zmienia danych w Symfonii.</p>
+            <div class="flow-meta"><span>Windows</span><span>SQL Server</span><span>Symfonia FK i Handel</span></div>
+          </div>
+        </div>
+</details>
+      <details class="soft" id="keycopy">
+        <summary><div class="prod-name"><img class="prod-logo" src="logo/kcsoft-logo-poziom.webp?v=kc3" alt="KC Soft — KeySee" width="48" height="16"><div><b>Key<em>Copy</em></b><small>Kopiowanie i wysyłka dokumentów sprzedaży</small></div><span class="prod-brand"><small>Dla</small><img class="prod-logo" src="logo/symfonia.webp" alt="Symfonia sp. z o.o." width="62" height="16"></span></div><span class="soft-more">Szczegóły</span></summary>
+        <div class="prod-panel">
+          <div>
+            <p class="eyebrow">Symfonia Handel · wersja pilotażowa</p>
+            <h2>Kopie dokumentów sprzedaży z wybraną datą, wysłane do kontrahenta jednym kliknięciem</h2>
+            <p class="lead">KeyCopy wyszukuje w Symfonii Handel faktury i paragony oznaczone wskazanym znacznikiem, tworzy ich kopie przez Symfonia WebAPI i wysyła je e-mailem (PDF) na adres z kartoteki kontrahenta. Kopia różni się od oryginału tylko datą wystawienia, datą sprzedaży i terminem płatności. Znacznik zostaje na dokumencie źródłowym, a uruchomienie jest ręczne i pod kontrolą użytkownika.</p>
+            <ul class="prod-feats">
+              <li><b>Podgląd przed wykonaniem</b><span>Lista dokumentów i adresów oraz potwierdzenie liczby kopii.</span></li>
+              <li><b>Adres z kartoteki kontrahenta</b><span>Brak adresu oznaczany jest w historii, bez blokowania reszty.</span></li>
+              <li><b>Ochrona przed dublami</b><span>Ten sam dokument nie jest domyślnie kopiowany drugi raz na tę samą datę; kolejną kopię wystawisz świadomie jedną opcją.</span></li>
+              <li><b>Faktury, paragony i WZ</b><span>Kopia dokumentu sprzedaży, opcjonalnie z wystawionym dokumentem WZ.</span></li>
+              <li><b>Ustawienia dla administratora</b><span>Baza Handlu, WebAPI, poczta (SMTP), nadawca, szablon i znacznik; testy połączeń.</span></li>
+              <li><b>Historia i statusy</b><span>Kopia utworzona, wysłana, brak adresu, błąd, z dziennikiem przebiegu.</span></li>
+              <li><b>Własne okno programu</b><span>Role: administrator i użytkownik, hasła i blokada po błędnych logowaniach; opcjonalnie panel w przeglądarce.</span></li>
+            </ul>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KeyCopy">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KeyCopy">Poproś o wersję próbną</a></div>
+          </div>
+          <div class="flow" role="img" aria-label="Obieg: oznaczone dokumenty, podgląd, kopia w Handlu, wysyłka e-mail">
+            <div class="flow-h"><span>Uruchomienie ręczne</span><b>Symfonia Handel</b></div>
+            <ol>
+              <li class="done"><div><b>Znacznik X</b><span>Dokumenty do skopiowania są oznaczone w Handlu.</span></div></li>
+              <li class="done"><div><b>Podgląd</b><span>Użytkownik wybiera datę i sprawdza listę.</span></div></li>
+              <li><div><b>Kopia przez WebAPI</b><span>Nowy dokument (i WZ) powstaje z wybraną datą.</span></div></li>
+              <li><div><b>Wysyłka e-mail</b><span>Kopia trafia na adres kontrahenta, wynik w historii.</span></div></li>
+            </ol>
+            <p class="back"><b>Bezpiecznie:</b> limit kopii na uruchomienie, tryb testowy poczty i historia każdej operacji.</p>
+            <div class="flow-meta"><span>Windows</span><span>Symfonia WebAPI</span><span>SMTP</span></div>
+          </div>
+        </div>
+</details>
       <details class="soft" id="keydesk">
         <summary><div class="prod-name"><img class="prod-logo" src="logo/kcsoft-logo-poziom.webp?v=kc3" alt="KC Soft — KeySee" width="48" height="16"><div><b>Key<em>Desk</em></b><small>System zgłoszeń dla firm</small></div></div><span class="soft-more">Szczegóły</span></summary>
       <div class="prod-panel">
@@ -744,7 +818,7 @@ body.scrolled .bgrobot{opacity:.12}
             <li><b>Pełna historia zmian</b><span>Dziennik pokazuje, kto i kiedy co zmienił.</span></li>
             <li><b>Twoje dane u Ciebie</b><span>Osobna instalacja i baza dla każdej firmy, na Twoim serwerze albo w chmurze.</span></li>
           </ul>
-          <div class="prod-cta"><a class="btn btn-primary" href="#kontakt">Poproś o wersję próbną</a><a class="btn btn-ghost" href="#kontakt">Zapytaj o wdrożenie</a></div>
+          <div class="prod-cta"><a class="btn btn-primary" href="#kontakt">Poproś o wersję próbną</a><a class="btn btn-ghost" href="#kontakt">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/KeyDesk-instrukcja.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
         </div>
         <div class="flow" role="img" aria-label="Obieg zgłoszenia w KeyDesk: zgłoszenie, akceptacja, realizacja, potwierdzenie zamknięcia">
           <div class="flow-h"><span>Zgłoszenie #1042</span><b>Faktury nie trafiają do księgowości</b></div>
@@ -778,7 +852,7 @@ body.scrolled .bgrobot{opacity:.12}
               <li><b>Jasny podgląd frekwencji</b><span>Lista odpowiedzi na karcie spotkania i w szczegółach wydarzenia.</span></li>
               <li><b>Wspólne dane zespołu</b><span>Uczestnicy i administratorzy pracują na tych samych grupach i spotkaniach.</span></li>
             </ul>
-            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="Spotkajmy się – zapisy i potwierdzenia">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="Spotkajmy się – zapisy i potwierdzenia">Omów potrzeby zespołu</a></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="Spotkajmy się – zapisy i potwierdzenia">Zapytaj o wdrożenie</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="Spotkajmy się – zapisy i potwierdzenia">Omów potrzeby zespołu</a><a class="btn btn-ghost" href="https://raw.githubusercontent.com/krzysztofcytryniak/kcsoft-www/downloads/dokumentacja/Spotkajmy-sie-instrukcja.pdf" target="_blank" rel="noopener">📄 Dokumentacja (PDF)</a></div>
           </div>
           <div class="flow" role="img" aria-label="Organizacja spotkania: grupa, zaproszenie, odpowiedź i podgląd frekwencji">
             <div class="flow-h"><span>Spotkanie zespołu</span><b>Wszyscy wiedzą, co dalej</b></div>
@@ -797,6 +871,38 @@ body.scrolled .bgrobot{opacity:.12}
           <figcaption>Główny widok: spotkania zespołu, odpowiedzi uczestników i frekwencja.</figcaption>
         </figure>
 </details>
+
+      <details class="soft" id="keysee-kontrola">
+        <summary><div class="prod-name"><img class="prod-logo" src="logo/kcsoft-logo-poziom.webp?v=kc3" alt="KC Soft — KeySee" width="48" height="16"><div><b>KeySee <em>Kontrola</em></b><small>Przegląd zabezpieczeń klientów firmy IT</small></div></div><span class="soft-more">Szczegóły</span></summary>
+        <div class="prod-panel">
+          <div>
+            <p class="eyebrow">Własny program KC Soft · wersja pokazowa</p>
+            <h2>Wiesz, u którego klienta czego brakuje. Bez szukania w arkuszach.</h2>
+            <p class="lead">Obsługujesz kilku lub kilkunastu klientów i trudno pamiętać, u kogo są aktualne kopie zapasowe, u kogo włączone logowanie dwuskładnikowe, a u kogo nikt nie sprawdził, czy kopię da się odtworzyć. KeySee Kontrola zbiera to w jednym miejscu: widzisz, co jest w porządku, czego brakuje i kto ma to naprawić.</p>
+            <ul class="prod-feats">
+              <li><b>Karta każdego klienta</b><span>Siedem prostych pytań o zabezpieczenia: logowanie dwuskładnikowe, konta administratorów, aktualizacje, ochrona komputerów, kopie zapasowe, próba odtworzenia kopii i plan na wypadek awarii lub ataku.</span></li>
+              <li><b>Wiesz, co jest pewne</b><span>Przy każdym pytaniu zaznaczasz: „Sprawdzone” (z krótką notatką, skąd to wiesz), „Klient mówi, że jest” albo „Nie wiadomo”. Nie pomylisz tego, co sprawdziłeś, z tym, co tylko usłyszałeś.</span></li>
+              <li><b>Lista rzeczy do zrobienia</b><span>Dla każdego braku zakładasz zadanie: kto się nim zajmie, do kiedy i jak jest pilne. Zaległości widać od razu.</span></li>
+              <li><b>Raport dla klienta</b><span>Raz w miesiącu pobierasz zestawienie do Excela albo drukujesz je do PDF i pokazujesz klientowi, co zostało zrobione.</span></li>
+              <li><b>Historia zmian i przypomnienia</b><span>Przy każdym kliencie widzisz, kto i kiedy coś zmienił. Na ekranie głównym program przypomina o sprawdzonych zabezpieczeniach, które tracą ważność w ciągu 14 dni.</span></li> <li><b>Praca w zespole</b><span>Każdy ma własne konto. Administrator decyduje, kto może zmieniać dane, a kto tylko je oglądać. Zapomniane hasło odzyskasz własnym kodem odzyskiwania.</span></li>
+            </ul>
+            <div class="prod-video" style="margin:22px 0 4px"><p class="eyebrow" style="margin-bottom:8px">Film: nagranie z aplikacji (ok. 2 min)</p><video controls preload="metadata" playsinline src="video/keysee-kontrola-nagranie.mp4" title="KeySee Kontrola – nagranie z aplikacji" style="display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid #d7e3ea;background:#0b2a3c"></video><p style="margin-top:8px;font-size:.85rem;opacity:.75">Dane na ekranie są przykładowe · <a href="video/keysee-kontrola-nagranie.mp4" download>Pobierz film (MP4, 1,8 MB)</a></p></div>
+            <div class="prod-cta"><a class="btn btn-ghost" href="https://drive.google.com/file/d/1m8s7r9kFjZS8ptcyt-hJklWBnYXq293L/view?usp=drivesdk" target="_blank" rel="noopener">▶ Film: krótko o programie (40 s)</a></div>
+            <div class="prod-cta"><a class="btn btn-primary" href="#kontakt" data-product-topic="KeySee Kontrola – przegląd zabezpieczeń klientów firmy IT">Umów pokaz</a><a class="btn btn-ghost" href="#kontakt" data-product-topic="KeySee Kontrola – przegląd zabezpieczeń klientów firmy IT">Zapytaj o wersję próbną</a></div>
+          </div>
+          <div class="flow" role="img" aria-label="Jak działa KeySee Kontrola: dodajesz klienta, odpowiadasz na pytania, przydzielasz zadania i wysyłasz miesięczny raport">
+            <div class="flow-h"><span>Jak to działa</span><b>Od klienta do raportu</b></div>
+            <ol>
+              <li class="done"><div><b>Dodajesz klienta</b><span>Powstaje karta z siedmioma pytaniami o zabezpieczenia.</span></div></li>
+              <li class="done"><div><b>Odpowiadasz i dopisujesz notatkę</b><span>Krótko: skąd wiesz, że jest w porządku.</span></div></li>
+              <li><div><b>Przydzielasz zadania</b><span>Kto ma poprawić braki i do kiedy.</span></div></li>
+              <li><div><b>Wysyłasz raport</b><span>Miesięczne zestawienie dla klienta.</span></div></li>
+            </ol>
+            <p class="back"><b>To wersja pokazowa.</b> Program jest na wczesnym etapie i pokazuję go na przykładowych danych. Pomaga uporządkować pracę, ale nie jest formalnym audytem ani certyfikatem.</p>
+            <div class="flow-meta"><span>program na Windows</span><span>Excel (CSV)</span><span>PDF</span></div>
+          </div>
+        </div>
+      </details>
       </div>
     </div>
   </section>
@@ -817,6 +923,8 @@ body.scrolled .bgrobot{opacity:.12}
         <li><b><a href="#ksef-dekretacje" data-open="ksef-dekretacje">KSeF Dekretacje</a></b><span>Własny projekt KC Soft dla Symfonii Finanse i Księgowość: pobieranie faktur, propozycje dekretów i przekazanie zatwierdzonych dokumentów.</span></li>
         <li><b><a href="#ksef-uzgadnianie" data-open="ksef-uzgadnianie">KSeF Uzgadnianie</a></b><span>Własne narzędzie KC Soft dla biur rachunkowych: porównanie faktur zakupowych z KSeF z księgami Symfonii FK i raport rozbieżności w Excelu.</span></li>
         <li><b><a href="#webapi-monitor" data-open="webapi-monitor">WebAPI Monitor</a></b><span>Własny monitor KC Soft dla Symfonia WebAPI: kontrola usług Handel i FK, alerty o awariach oraz automatyczne restarty.</span></li>
+        <li><b><a href="#kontrola-danych" data-open="kontrola-danych">Kontrola jakości danych</a></b><span>Własne narzędzie KC Soft do kontroli danych w Symfonia Finanse i Księgowość oraz Handel: gotowe reguły SQL, raport błędów i ocena dla klienta. Tylko odczyt.</span></li>
+        <li><b><a href="#keycopy" data-open="keycopy">KeyCopy</a></b><span>Własne narzędzie KC Soft dla Symfonia Handel: wyszukanie oznaczonych faktur i paragonów, kopie przez Symfonia WebAPI i wysyłka e-mailem w PDF.</span></li>
       </ul>
     </div>
   </section>
@@ -938,7 +1046,7 @@ body.scrolled .bgrobot{opacity:.12}
         <div class="cinfo">
           <div><span>E-mail</span><b><a href="mailto:kontakt@kcsoft.pl">kontakt@kcsoft.pl</a></b></div>
           <div><span>Bezpośrednio</span><b><a href="mailto:krzysztof.cytryniak@kcsoft.pl">krzysztof.cytryniak@kcsoft.pl</a></b></div>
-          <div><span>Telefon</span><b><a href="tel:+48693931178">693-931-178</a></b></div>
+          <div><span>Telefon</span><b><a href="tel:+48222069800">22 206-98-00</a></b></div>
           <div><span>Kto odpowiada</span><b>Krzysztof Cytryniak · KC Soft</b></div>
           <div><span>Lokalizacja</span><b>Warszawa · zdalnie w całej Polsce</b></div>
         </div>
@@ -964,6 +1072,7 @@ body.scrolled .bgrobot{opacity:.12}
               <option>KSeF Panel biura – uzgadnianie, płatności i e-Doręczenia</option>
               <option>Spotkajmy się – zapisy i potwierdzenia</option>
               <option>WebAPI Monitor</option>
+              <option>KeyCopy</option>
               <option>Symfonia ERP / WebAPI</option>
               <option>Inny temat</option>
             </select>
@@ -1062,7 +1171,7 @@ body.scrolled .bgrobot{opacity:.12}
 })();
 </script>
 
-<div class="mbar"><a class="btn btn-ghost" href="tel:+48693931178">Zadzwoń</a><a class="btn btn-primary" href="#kontakt">Napisz</a></div>
+<div class="mbar"><a class="btn btn-ghost" href="tel:+48222069800">Zadzwoń</a><a class="btn btn-primary" href="#kontakt">Napisz</a></div>
 <script>
 (function(){var h=document.querySelector('header.top'),b=h&&h.querySelector('.navtoggle');if(!b)return;
 function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')}
