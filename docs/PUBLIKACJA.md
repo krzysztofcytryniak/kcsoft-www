@@ -4,7 +4,7 @@
 
 Stan na 2026-12-23. Strona działa na Cloudflare Pages w projekcie `kcsoft`. Nową wersję wgrywa się ręcznie jako plik ZIP. Zmiana w GitHub sama nie zmienia strony.
 
-Kopie strony na dysku (`_kcsoft-www`) i w GitHub (`site/`) uzupełniono 2026-12-23 do stanu strony na żywo. Przy każdej zmianie strony aktualizuj oba miejsca. Jeśli ktoś opublikuje coś z innego miejsca, najpierw uzupełnij kopie, bo inaczej następna publikacja cofnie tę zmianę.
+Kopie strony na dysku (`D:\KCSoft\_kcsoft-www`) i w GitHub (`site/`) uzupełniono 2026-12-23 do stanu strony na żywo. Przy każdej zmianie strony aktualizuj oba miejsca. Jeśli ktoś opublikuje coś z innego miejsca, najpierw uzupełnij kopie, bo inaczej następna publikacja cofnie tę zmianę.
 
 ## 1. Dane logowania
 
@@ -33,7 +33,7 @@ Nowa wersja zastępuje poprzednią w całości. Czego nie ma w ZIP-ie, tego nie 
    - pliki `index.html`, `404.html`, `robots.txt`, `sitemap.xml` i `favicon.ico`,
    - foldery `logo`, `screenshots`, `fonts`, `panel-biura` i `video`.
 3. Wejdź do środka folderu, zaznacz wszystko (Ctrl+A) i spakuj do ZIP. `index.html` musi leżeć bezpośrednio w ZIP-ie, a nie w podfolderze.
-4. Zapisz plik jako `D:\Spectra\SpectraHelp\_kcsoft-www\kcsoft-strona-www.zip`. Starszy ZIP zachowaj pod inną nazwą.
+4. Zapisz plik jako `D:\KCSoft\_kcsoft-www\kcsoft-strona-www.zip`. Starszy ZIP zachowaj pod inną nazwą.
 5. Nie pakuj całego folderu `_kcsoft-www`. Są w nim kopie zapasowe i ta dokumentacja, a wszystko z ZIP-a staje się publiczne.
 
 Limit przy wgrywaniu w przeglądarce to 1000 plików i 25 MiB na jeden plik.
