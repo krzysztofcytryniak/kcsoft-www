@@ -13,6 +13,8 @@ Stan w repo: produkcja z 2026-12-09 (wdrożenie `dfd0d574`, oficjalne logo z met
 
 ## Wdrożenie strony
 
+Pełna instrukcja (logowanie, publikacja, powrót do starszej wersji): [docs/PUBLIKACJA.md](docs/PUBLIKACJA.md).
+
 Każde wdrożenie musi zawierać **wszystkie** pliki z `site/` (direct upload nie dokłada brakujących plików z poprzedniej wersji).
 
 1. Spakuj zawartość katalogu `site/` (pliki w korzeniu zipa, nie folder `site`):
